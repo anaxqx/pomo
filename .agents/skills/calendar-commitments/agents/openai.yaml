@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calendar Commitments"
+  short_description: "Safely write verified commitments to Google Calendar"
+  default_prompt: "Use $calendar-commitments to add this confirmed appointment to my Google Calendar and Time Manager."

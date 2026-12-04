@@ -1,0 +1,35 @@
+{
+  "name": "pomo",
+  "version": "0.1.0",
+  "description": "A local planning and focus workspace with optional agent and chat connections.",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "pomo": "./bin/cyberboss.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node ./bin/cyberboss.js time-manager-ui",
+    "time-manager:ui": "node ./bin/cyberboss.js time-manager-ui",
+    "start:live": "node ./bin/cyberboss.js start --live",
+    "start:codex": "node ./scripts/run-with-runtime.js codex start --live",
+    "start:claude": "node ./scripts/run-with-runtime.js claude start --live",
+    "mcp:demo": "node ./bin/cyberboss.js tool-mcp-server",
+    "observer:live": "node ./bin/cyberboss.js observer-server --live",
+    "build:rail": "npm --prefix apps/swiss-focus-rail run build",
+    "doctor": "node ./bin/cyberboss.js doctor",
+    "help": "node ./bin/cyberboss.js help",
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/core/candidate-environment.js && node --check src/core/app.js && node --check src/app/time-manager-server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "qrcode-terminal": "0.12.0",
+    "timeline-for-agent": "https://codeload.github.com/WenXiaoWendy/timeline-for-agent/tar.gz/216dabb0567722f2cc486e4df8cb9611f408a663",
+    "ws": "^8.19.0"
+  }
+}

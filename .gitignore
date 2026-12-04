@@ -1,0 +1,37 @@
+node_modules/
+.DS_Store
+.env
+.mcp.json
+.claude/settings.json
+.claude/settings.local.json
+npm-debug.log*
+third_party/
+firmware/
+apps/swiss-focus-rail/scripts/.gtfs-cache/
+apps/swiss-focus-rail/scripts/.osm-cache/
+apps/swiss-focus-rail/dist/
+
+# Local Cherri compiler output; auditable sources live in shortcuts/*.cherri
+shortcuts/*_unsigned.shortcut
+shortcuts/*_processed.cherri
+shortcuts/*.plist
+shortcuts/*.shortcut
+
+# Compiled observer helper: built per machine by apps/macos-observer/build-helper.sh
+apps/macos-observer/helper/display-state
+
+# Compiled menu bar pet: built per machine by apps/menubar-pet/build.sh
+apps/menubar-pet/menubar-pet
+
+# Candidate-only runtime state and configuration
+.state/
+
+# Generated evaluation evidence and local Python state
+__pycache__/
+evals/results/plan-move-proof/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Optional local Swiss GTFS data
+/apps/swiss-focus-rail/src/data/generated-routes.json

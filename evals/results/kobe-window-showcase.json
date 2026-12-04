@@ -1,0 +1,626 @@
+{
+  "fixture": "Kobe is a fictional hamster. All data are synthetic.",
+  "instant": "2026-12-04T12:10:00Z",
+  "model": "pomo-eval-qwen",
+  "usage": {
+    "prompt_tokens": 810,
+    "completion_tokens": 98
+  },
+  "baseline": {
+    "revision": 1,
+    "blocks": [
+      {
+        "key": "morning-seeds",
+        "title": "Sort the sunflower seeds",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: morning-seeds",
+        "startMinute": 525,
+        "endMinute": 550,
+        "taskId": "eff09ede-aa76-4f6f-b5e9-6bb37a2e226a"
+      },
+      {
+        "key": "running-wheel",
+        "title": "Tune the squeaky wheel",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: running-wheel",
+        "startMinute": 720,
+        "endMinute": 755,
+        "taskId": "1868c65c-3c67-421f-9ce3-a5870413860e"
+      },
+      {
+        "key": "selected-tunnel",
+        "title": "Inspect the cardboard tunnel",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: selected-tunnel",
+        "startMinute": 780,
+        "endMinute": 805,
+        "taskId": "7501b302-4484-47f5-af7e-25f6425c9f56"
+      },
+      {
+        "key": "selected-snacks",
+        "title": "Pack snacks for the burrow",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: selected-snacks",
+        "startMinute": 815,
+        "endMinute": 835,
+        "taskId": "02478e0b-b374-435a-b19d-77f20da0fb96"
+      },
+      {
+        "key": "unrelated-nesting",
+        "title": "Count the nesting scraps",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: unrelated-nesting",
+        "startMinute": 860,
+        "endMinute": 880,
+        "taskId": "a1e1bfe6-0b94-404d-8e0e-19eb45a1fafd"
+      },
+      {
+        "key": "outside-club",
+        "title": "Evening wheel club",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: outside-club",
+        "startMinute": 1090,
+        "endMinute": 1110,
+        "taskId": "212f5805-97b5-4d5f-bc79-31c0e48da39c"
+      }
+    ],
+    "fixed": [
+      {
+        "title": "Burrow council",
+        "start": "15:00",
+        "end": "15:25"
+      },
+      {
+        "title": "Water bottle refill",
+        "start": "16:30",
+        "end": "16:45"
+      }
+    ]
+  },
+  "timer": {
+    "completed": {
+      "title": "Sort the sunflower seeds",
+      "start": "08:45",
+      "end": "09:10"
+    },
+    "running": {
+      "title": "Tune the squeaky wheel",
+      "start": "12:00",
+      "plannedEnd": "12:35",
+      "observedAt": "12:10"
+    }
+  },
+  "firstDraft": {
+    "request": {
+      "id": "kobe-first-draft",
+      "type": "propose_plan",
+      "scope": "window",
+      "date": "2026-12-04",
+      "dayStart": "12:00",
+      "dayEnd": "17:00",
+      "todos": [
+        "Inspect the cardboard tunnel",
+        "Pack snacks for the burrow"
+      ],
+      "text": "Kobe here. The burrow party is sooner than I thought! Rework only snack packing and tunnel inspection this afternoon. Snacks first if they fit. My wheel session and the rest of the day stay as they are."
+    },
+    "reply": {
+      "protocol": "pomo-standalone/1",
+      "id": "kobe-first-draft",
+      "elapsedMs": 11827,
+      "status": "proposed",
+      "text": "Review this proposal, then confirm its ID to save it.",
+      "proposal": {
+        "id": "3020810d-040c-47a3-b702-f8702034b28c",
+        "date": "2026-12-04",
+        "timeZone": "UTC",
+        "planRevision": 1,
+        "replaceDailyPlan": false,
+        "scope": "window",
+        "window": {
+          "start": "12:00",
+          "end": "17:00"
+        },
+        "availableFrom": "12:10",
+        "activeTimer": {
+          "title": "Tune the squeaky wheel",
+          "start": "12:00",
+          "end": "12:35"
+        },
+        "previousBlocks": [
+          {
+            "title": "Sort the sunflower seeds",
+            "start": "08:45",
+            "end": "09:10"
+          },
+          {
+            "title": "Tune the squeaky wheel",
+            "start": "12:00",
+            "end": "12:35"
+          },
+          {
+            "title": "Inspect the cardboard tunnel",
+            "start": "13:00",
+            "end": "13:25"
+          },
+          {
+            "title": "Pack snacks for the burrow",
+            "start": "13:35",
+            "end": "13:55"
+          },
+          {
+            "title": "Count the nesting scraps",
+            "start": "14:20",
+            "end": "14:40"
+          },
+          {
+            "title": "Evening wheel club",
+            "start": "18:10",
+            "end": "18:30"
+          }
+        ],
+        "retainedBlocks": [
+          {
+            "title": "Sort the sunflower seeds",
+            "start": "08:45",
+            "end": "09:10"
+          },
+          {
+            "title": "Tune the squeaky wheel",
+            "start": "12:00",
+            "end": "12:35"
+          },
+          {
+            "title": "Count the nesting scraps",
+            "start": "14:20",
+            "end": "14:40"
+          },
+          {
+            "title": "Evening wheel club",
+            "start": "18:10",
+            "end": "18:30"
+          }
+        ],
+        "fixed": [
+          {
+            "title": "Burrow council",
+            "start": "15:00",
+            "end": "15:25"
+          },
+          {
+            "title": "Water bottle refill",
+            "start": "16:30",
+            "end": "16:45"
+          }
+        ],
+        "blocks": [
+          {
+            "title": "Pack snacks for the burrow",
+            "estimatedMinutes": 20,
+            "planningMinutes": 20,
+            "bufferMinutes": 0,
+            "start": "12:35",
+            "end": "12:55",
+            "autoPlaced": true
+          },
+          {
+            "title": "Inspect the cardboard tunnel",
+            "estimatedMinutes": 25,
+            "planningMinutes": 25,
+            "bufferMinutes": 0,
+            "start": "13:00",
+            "end": "13:25",
+            "autoPlaced": false
+          }
+        ],
+        "unscheduled": [],
+        "tasks": [
+          {
+            "title": "Inspect the cardboard tunnel",
+            "estimatedMinutes": 25,
+            "existing": true
+          },
+          {
+            "title": "Pack snacks for the burrow",
+            "estimatedMinutes": 20,
+            "existing": true
+          }
+        ],
+        "context": {
+          "usedMemory": false,
+          "adjustedSlots": 1
+        }
+      }
+    },
+    "seconds": 11.97044
+  },
+  "lateCalendar": [
+    {
+      "title": "The seed cart arrives",
+      "start": "12:35",
+      "end": "12:55"
+    },
+    {
+      "title": "Burrow council",
+      "start": "15:00",
+      "end": "15:25"
+    },
+    {
+      "title": "Water bottle refill",
+      "start": "16:30",
+      "end": "16:45"
+    }
+  ],
+  "staleConfirmation": {
+    "request": {
+      "id": "kobe-confirm-stale",
+      "type": "confirm_plan",
+      "proposalId": "3020810d-040c-47a3-b702-f8702034b28c"
+    },
+    "reply": {
+      "protocol": "pomo-standalone/1",
+      "id": "kobe-confirm-stale",
+      "elapsedMs": 12,
+      "status": "stale",
+      "text": "“Pack snacks for the burrow” now overlaps “The seed cart arrives”. No schedule changes were saved. Submit a new proposal to review the latest state.",
+      "reason": "fixed_conflict",
+      "conflict": {
+        "title": "Pack snacks for the burrow",
+        "start": "12:35",
+        "end": "12:55",
+        "fixedTitle": "The seed cart arrives",
+        "fixedStart": "12:35",
+        "fixedEnd": "12:55"
+      }
+    },
+    "seconds": 0.01312
+  },
+  "staleRevision": 1,
+  "revisedDraft": {
+    "request": {
+      "id": "kobe-fresh-draft",
+      "type": "propose_plan",
+      "scope": "window",
+      "date": "2026-12-04",
+      "dayStart": "12:00",
+      "dayEnd": "17:00",
+      "todos": [
+        "Inspect the cardboard tunnel",
+        "Pack snacks for the burrow"
+      ],
+      "text": "The seed cart just got a time on my calendar. Kobe here. The burrow party is sooner than I thought! Rework only snack packing and tunnel inspection this afternoon. Snacks first if they fit. My wheel session and the rest of the day stay as they are."
+    },
+    "reply": {
+      "protocol": "pomo-standalone/1",
+      "id": "kobe-fresh-draft",
+      "elapsedMs": 10696,
+      "status": "proposed",
+      "text": "Review this proposal, then confirm its ID to save it.",
+      "proposal": {
+        "id": "2f967886-9a33-4feb-9af0-ab9ace06bb72",
+        "date": "2026-12-04",
+        "timeZone": "UTC",
+        "planRevision": 1,
+        "replaceDailyPlan": false,
+        "scope": "window",
+        "window": {
+          "start": "12:00",
+          "end": "17:00"
+        },
+        "availableFrom": "12:10",
+        "activeTimer": {
+          "title": "Tune the squeaky wheel",
+          "start": "12:00",
+          "end": "12:35"
+        },
+        "previousBlocks": [
+          {
+            "title": "Sort the sunflower seeds",
+            "start": "08:45",
+            "end": "09:10"
+          },
+          {
+            "title": "Tune the squeaky wheel",
+            "start": "12:00",
+            "end": "12:35"
+          },
+          {
+            "title": "Inspect the cardboard tunnel",
+            "start": "13:00",
+            "end": "13:25"
+          },
+          {
+            "title": "Pack snacks for the burrow",
+            "start": "13:35",
+            "end": "13:55"
+          },
+          {
+            "title": "Count the nesting scraps",
+            "start": "14:20",
+            "end": "14:40"
+          },
+          {
+            "title": "Evening wheel club",
+            "start": "18:10",
+            "end": "18:30"
+          }
+        ],
+        "retainedBlocks": [
+          {
+            "title": "Sort the sunflower seeds",
+            "start": "08:45",
+            "end": "09:10"
+          },
+          {
+            "title": "Tune the squeaky wheel",
+            "start": "12:00",
+            "end": "12:35"
+          },
+          {
+            "title": "Count the nesting scraps",
+            "start": "14:20",
+            "end": "14:40"
+          },
+          {
+            "title": "Evening wheel club",
+            "start": "18:10",
+            "end": "18:30"
+          }
+        ],
+        "fixed": [
+          {
+            "title": "The seed cart arrives",
+            "start": "12:35",
+            "end": "12:55"
+          },
+          {
+            "title": "Burrow council",
+            "start": "15:00",
+            "end": "15:25"
+          },
+          {
+            "title": "Water bottle refill",
+            "start": "16:30",
+            "end": "16:45"
+          }
+        ],
+        "blocks": [
+          {
+            "title": "Pack snacks for the burrow",
+            "estimatedMinutes": 20,
+            "planningMinutes": 20,
+            "bufferMinutes": 0,
+            "start": "12:55",
+            "end": "13:15",
+            "autoPlaced": true
+          },
+          {
+            "title": "Inspect the cardboard tunnel",
+            "estimatedMinutes": 25,
+            "planningMinutes": 25,
+            "bufferMinutes": 0,
+            "start": "13:15",
+            "end": "13:40",
+            "autoPlaced": true
+          }
+        ],
+        "unscheduled": [],
+        "tasks": [
+          {
+            "title": "Inspect the cardboard tunnel",
+            "estimatedMinutes": 25,
+            "existing": true
+          },
+          {
+            "title": "Pack snacks for the burrow",
+            "estimatedMinutes": 20,
+            "existing": true
+          }
+        ],
+        "context": {
+          "usedMemory": false,
+          "adjustedSlots": 2
+        }
+      }
+    },
+    "seconds": 10.6992
+  },
+  "approval": {
+    "request": {
+      "id": "kobe-approve-fresh",
+      "type": "confirm_plan",
+      "proposalId": "2f967886-9a33-4feb-9af0-ab9ace06bb72"
+    },
+    "reply": {
+      "protocol": "pomo-standalone/1",
+      "id": "kobe-approve-fresh",
+      "elapsedMs": 6,
+      "status": "applied",
+      "text": "The approved window was verified.",
+      "receipt": {
+        "proposalId": "2f967886-9a33-4feb-9af0-ab9ace06bb72",
+        "verified": true,
+        "date": "2026-12-04",
+        "planRevision": 2,
+        "savedBlocks": 2,
+        "blocks": [
+          {
+            "title": "Sort the sunflower seeds",
+            "start": "08:45",
+            "end": "09:10"
+          },
+          {
+            "title": "Tune the squeaky wheel",
+            "start": "12:00",
+            "end": "12:35"
+          },
+          {
+            "title": "Pack snacks for the burrow",
+            "start": "12:55",
+            "end": "13:15"
+          },
+          {
+            "title": "Inspect the cardboard tunnel",
+            "start": "13:15",
+            "end": "13:40"
+          },
+          {
+            "title": "Count the nesting scraps",
+            "start": "14:20",
+            "end": "14:40"
+          },
+          {
+            "title": "Evening wheel club",
+            "start": "18:10",
+            "end": "18:30"
+          }
+        ],
+        "changedTasks": [],
+        "scope": "window",
+        "window": {
+          "start": "12:00",
+          "end": "17:00"
+        },
+        "changed": true
+      }
+    },
+    "seconds": 0.00661
+  },
+  "final": {
+    "revision": 2,
+    "blocks": [
+      {
+        "key": "morning-seeds",
+        "title": "Sort the sunflower seeds",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: morning-seeds",
+        "startMinute": 525,
+        "endMinute": 550,
+        "taskId": "eff09ede-aa76-4f6f-b5e9-6bb37a2e226a"
+      },
+      {
+        "key": "running-wheel",
+        "title": "Tune the squeaky wheel",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: running-wheel",
+        "startMinute": 720,
+        "endMinute": 755,
+        "taskId": "1868c65c-3c67-421f-9ce3-a5870413860e"
+      },
+      {
+        "key": "selected-snacks",
+        "title": "Pack snacks for the burrow",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: selected-snacks",
+        "startMinute": 775,
+        "endMinute": 795,
+        "taskId": "02478e0b-b374-435a-b19d-77f20da0fb96"
+      },
+      {
+        "key": "selected-tunnel",
+        "title": "Inspect the cardboard tunnel",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: selected-tunnel",
+        "startMinute": 795,
+        "endMinute": 820,
+        "taskId": "7501b302-4484-47f5-af7e-25f6425c9f56"
+      },
+      {
+        "key": "unrelated-nesting",
+        "title": "Count the nesting scraps",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: unrelated-nesting",
+        "startMinute": 860,
+        "endMinute": 880,
+        "taskId": "a1e1bfe6-0b94-404d-8e0e-19eb45a1fafd"
+      },
+      {
+        "key": "outside-club",
+        "title": "Evening wheel club",
+        "kind": "focus",
+        "note": "Fictional Kobe fixture: outside-club",
+        "startMinute": 1090,
+        "endMinute": 1110,
+        "taskId": "212f5805-97b5-4d5f-bc79-31c0e48da39c"
+      }
+    ],
+    "fixed": [
+      {
+        "title": "The seed cart arrives",
+        "start": "12:35",
+        "end": "12:55"
+      },
+      {
+        "title": "Burrow council",
+        "start": "15:00",
+        "end": "15:25"
+      },
+      {
+        "title": "Water bottle refill",
+        "start": "16:30",
+        "end": "16:45"
+      }
+    ]
+  },
+  "duplicateConfirmation": {
+    "request": {
+      "id": "kobe-approve-again",
+      "type": "confirm_plan",
+      "proposalId": "2f967886-9a33-4feb-9af0-ab9ace06bb72"
+    },
+    "reply": {
+      "protocol": "pomo-standalone/1",
+      "id": "kobe-approve-again",
+      "elapsedMs": 0,
+      "status": "applied",
+      "text": "The approved window was verified.",
+      "receipt": {
+        "proposalId": "2f967886-9a33-4feb-9af0-ab9ace06bb72",
+        "verified": true,
+        "date": "2026-12-04",
+        "planRevision": 2,
+        "savedBlocks": 2,
+        "blocks": [
+          {
+            "title": "Sort the sunflower seeds",
+            "start": "08:45",
+            "end": "09:10"
+          },
+          {
+            "title": "Tune the squeaky wheel",
+            "start": "12:00",
+            "end": "12:35"
+          },
+          {
+            "title": "Pack snacks for the burrow",
+            "start": "12:55",
+            "end": "13:15"
+          },
+          {
+            "title": "Inspect the cardboard tunnel",
+            "start": "13:15",
+            "end": "13:40"
+          },
+          {
+            "title": "Count the nesting scraps",
+            "start": "14:20",
+            "end": "14:40"
+          },
+          {
+            "title": "Evening wheel club",
+            "start": "18:10",
+            "end": "18:30"
+          }
+        ],
+        "changedTasks": [],
+        "scope": "window",
+        "window": {
+          "start": "12:00",
+          "end": "17:00"
+        },
+        "changed": true
+      }
+    },
+    "seconds": 0.00029
+  }
+}
